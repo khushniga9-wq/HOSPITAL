@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ER Diagram - Hospital</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f6f8;
+            text-align: center;
+        }
+
+        .entity {
+            display: inline-block;
+            background: #90ee90;
+            padding: 15px;
+            margin: 20px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .attribute {
+            display: inline-block;
+            border: 2px solid #555;
+            border-radius: 50px;
+            padding: 5px 10px;
+            margin: 5px;
+            background: #eaffea;
+            font-size: 14px;
+        }
+
+        .relation {
+            display: inline-block;
+            background: #b2f2bb;
+            padding: 10px;
+            margin: 15px;
+            transform: rotate(45deg);
+        }
+
+        .container {
+            margin-top: 30px;
+        }
+
+        .line {
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>ER Diagram - Hospital Management System</h2>
+
+<div class="container">
+
+    <!-- Patient -->
+    <div class="entity">Patient</div><br>
+    <div class="attribute">name</div>
+    <div class="attribute">age</div>
+    <div class="attribute">gender</div>
+
+    <div class="line">↓</div>
+
+    <!-- Appointment -->
+    <div class="relation">Assigned</div><br>
+
+    <div class="line">↓</div>
+
+    <div class="entity">Appointment</div><br>
+    <div class="attribute">patient_name</div>
+    <div class="attribute">doctor_name</div>
+    <div class="attribute">app_date</div>
+    <div class="attribute">app_time</div>
+
+    <div class="line">↓</div>
+
+    <!-- Doctor -->
+    <div class="relation">Consults</div><br>
+
+    <div class="line">↓</div>
+
+    <div class="entity">Doctor</div><br>
+    <div class="attribute">name</div>
+    <div class="attribute">specialization</div>
+
+</div>
+
+</body>
+</html>
